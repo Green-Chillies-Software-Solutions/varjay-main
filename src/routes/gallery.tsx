@@ -1,8 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 
+import varjay1 from "@/assets/gallery/varjay1.png";
+import varjay2 from "@/assets/gallery/varjay2.png";
+import varjay3 from "@/assets/gallery/varjay3.png";
+import varjay4 from "@/assets/gallery/varjay4.png";
+import varjay5 from "@/assets/gallery/varjay5.png";
+import varjay6 from "@/assets/gallery/varjay6.png";
+import varjay7 from "@/assets/gallery/varjay7.png";
 import { ContactStrip } from "@/components/varjay/ContactStrip";
-import { GALLERY } from "@/components/varjay/data";
 import { breadcrumbSchema, ldJson } from "@/components/varjay/schema";
 
 const URL = "https://varjaymusic.com/gallery";
@@ -51,7 +57,7 @@ const Tabla_Prathamik_Certificates = [
   "https://i.ibb.co/cKGhggmw/Sarthak-Praveshika-Pratham-1-with-guru.jpg",
   "https://i.ibb.co/8DVJfm5M/Group-photo-Praveshika-Pratham.jpg",
 ];
-const ALL = [...EXTRA];
+const ALL = [...EXTRA, varjay1, varjay2, varjay3, varjay4, varjay5, varjay6, varjay7];
 
 // Extracted YouTube Links from the provided sheet
 const YOUTUBE_VIDEOS = [
